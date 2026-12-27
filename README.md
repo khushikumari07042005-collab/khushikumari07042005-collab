@@ -1,4 +1,4 @@
-# Hey, I'm Khushi Kumari! 👋
+# Hey, I'm Khushi Kumari! 
 
 ### 💻 CSE Student | Aspiring Full-Stack Developer
 
