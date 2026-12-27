@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hey, I'm Khushi Kumari! 👋
 
-<!--
-**khushikumari07042005-collab/khushikumari07042005-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 CSE Student | Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+I’m a Computer Science student passionate about learning, building and exploring technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe in learning by doing, building projects and improving a little every day.
+
+---
+
+### 🌱 About Me
+
+- 🎓 Computer Science & Engineering Student at NIAMT, Ranchi.
+- 💻 Currently learning Web Development.
+- 🚀 Exploring Full-Stack Development.
+- 📚 Practising Java and Data Structures & Algorithms.
+- 🌍 Interested in Open Source Contributions.
+- 🎯 Working towards becoming a better developer every day.
+
+### 🛠️ Technologies & Tools
+
+**Currently Learning**
+
+- HTML
+- CSS
+- JavaScript
+- Java
+
+**Tools**
+
+- Git
+- GitHub
+- VS Code
+
+### 🚀 What I'm Working Towards
+
+- Building meaningful real-world projects.
+- Strengthening my programming fundamentals.
+- Exploring open-source development.
+- Preparing for GSoC 2027.
+
+### 📌 My Development Philosophy
+
+> Learn consistently. Build practically. Improve continuously.
+
+### 🤝 Connect With Me
+
+- GitHub: [@khushikumari07042005-collab](https://github.com/khushikumari07042005-collab)
+- LinkedIn: [www.linkedin.com/in/khushi-kumari-0a0b0235b]
+
+---
+
+⭐ Thanks for visiting my profile!
