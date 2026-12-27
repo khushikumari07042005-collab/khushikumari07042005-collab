@@ -17,20 +17,21 @@ I believe in learning by doing, building projects and improving a little every d
 - 🌍 Interested in Open Source Contributions.
 - 🎯 Working towards becoming a better developer every day.
 
+
 ### 🛠️ Technologies & Tools
 
-**Currently Learning**
+**Languages & Web Development**
 
-- HTML
-- CSS
-- JavaScript
-- Java
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,java" />
+</p>
 
-**Tools**
+**Tools & Platforms**
 
-- Git
-- GitHub
-- VS Code
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
 
 ### 🚀 What I'm Working Towards
 
